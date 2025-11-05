@@ -152,6 +152,9 @@
       font-size: 0.9rem;
       border-top: 1px solid var(--border);
     }
+    /* Added for Middle-East Generics tab */
+    .flag { font-size:1.5rem; vertical-align:middle; }
+    .price { font-weight:900; color:#d32; }
   </style>
 </head>
 <body>
@@ -167,11 +170,11 @@
     <div class="tab" data-tab="tab2">Lasmiditan (Reyvow)</div>
     <div class="tab" data-tab="tab3">Saudi Arabia Patent Law</div>
     <div class="tab" data-tab="tab4">Patent vs Exclusivity</div>
+    <div class="tab" data-tab="tab5">🟩🇸🇦 Middle-East Generics</div>
   </div>
 
   <!-- TAB 1: Suzetrigine -->
   <div id="tab1" class="content active">
-
     <div class="section">
       <div class="section-header">Screenshot 1: Product 001 – SUZETRIGINE (JOURNAVX) 50MG</div>
       <div class="section-body">
@@ -195,7 +198,6 @@ Product No  Exclusivity Code  Exclusivity Expiration
         <button class="btn btn-copy" onclick="copyToClipboard(this, '.code')">Copy Text</button>
       </div>
     </div>
-
     <div class="section">
       <div class="section-header">Analysis: Can Generics Enter?</div>
       <div class="section-body">
@@ -204,12 +206,10 @@ Product No  Exclusivity Code  Exclusivity Expiration
         <p><strong>Conclusion</strong>: No ANDA submissions allowed until after Jan 30, 2030. Patent blocks approval until 2040 unless challenged.</p>
       </div>
     </div>
-
   </div>
 
   <!-- TAB 2: Lasmiditan -->
   <div id="tab2" class="content">
-
     <div class="section">
       <div class="section-header">Screenshot 2: Product 002 – LASMIDITAN SUCCINATE (REYVOW) 100MG</div>
       <div class="section-body">
@@ -241,7 +241,6 @@ Product No  Exclusivity Code  Exclusivity Expiration
         <button class="btn btn-copy" onclick="copyToClipboard(this, 'table')">Copy Table</button>
       </div>
     </div>
-
     <div class="section">
       <div class="section-header">Answer: Can Generics Submit Now? (Nov 2025)</div>
       <div class="section-body">
@@ -251,18 +250,15 @@ Product No  Exclusivity Code  Exclusivity Expiration
         <p>Approval blocked until patents expire or are invalidated (latest: <span class="highlight">2040</span>).</p>
       </div>
     </div>
-
   </div>
 
   <!-- TAB 3: Saudi Arabia -->
   <div id="tab3" class="content">
-
     <div class="section">
       <div class="section-header">Saudi Arabia: Patent Linkage & Generic Entry</div>
       <div class="section-body">
         <p><strong>Question</strong>: If a multinational misses patent registration in Saudi Arabia, can generics register?</p>
         <p class="highlight"><strong>YES</strong> – Until a patent is granted and listed with SFDA.</p>
-
         <h3>Key Rules</h3>
         <ul>
           <li>Patents must be filed with <strong>SAIP</strong> or <strong>GCC Patent Office</strong>.</li>
@@ -271,7 +267,6 @@ Product No  Exclusivity Code  Exclusivity Expiration
           <li>Later patent grant → Innovator can sue → SFDA may <strong>de-register</strong> generic.</li>
           <li><strong>Data Exclusivity</strong>: Up to 5 years (separate from patents).</li>
         </ul>
-
         <table>
           <thead>
             <tr><th>Scenario</th><th>Generic Entry</th><th>Innovator Recourse</th></tr>
@@ -284,12 +279,10 @@ Product No  Exclusivity Code  Exclusivity Expiration
         </table>
       </div>
     </div>
-
   </div>
 
   <!-- TAB 4: Patent vs Exclusivity -->
   <div id="tab4" class="content">
-
     <div class="section">
       <div class="section-header">Patent vs. Exclusivity – Full Comparison</div>
       <div class="section-body">
@@ -309,13 +302,41 @@ Product No  Exclusivity Code  Exclusivity Expiration
             <tr><td>Delisting</td><td>Possible</td><td>Not applicable</td></tr>
           </tbody>
         </table>
-
         <div class="note">
           <strong>Why Long Patent Expiry Matters</strong>: Extends monopoly beyond exclusivity. Enables evergreening, litigation leverage, and global licensing.
         </div>
       </div>
     </div>
+  </div>
 
+  <!-- TAB 5: Middle-East Generics -->
+  <div id="tab5" class="content">
+    <div class="section">
+      <div class="section-header">FIRST LASMIDITAN GENERICS WORLDWIDE</div>
+      <div class="section-body">
+        <table>
+          <tr><th>Country</th><th>Brand</th><th>Strength</th><th>Made by</th><th>Reg. No.</th><th>Price</th></tr>
+          <tr>
+            <td><span class="flag">🟩🇸🇦</span> Saudi</td>
+            <td>Acumig</td>
+            <td>100 mg</td>
+            <td>Hikma</td>
+            <td>2502256933</td>
+            <td class="price">19.38 SAR</td>
+          </tr>
+          <tr>
+            <td><span class="flag">🟩🇸🇦</span> Saudi</td>
+            <td>Acumig</td>
+            <td>50 mg</td>
+            <td>Hikma</td>
+            <td>2502256931</td>
+            <td class="price">11.24 SAR</td>
+          </tr>
+        </table>
+        <p>🧬 <a href="https://sdi.sfda.gov.sa/home/Result?drugId=13020" target="_blank">Live SFDA page</a></p>
+        <p>🗓️ US generics still <strong>1,452 days</strong> away (31 Jan 2030)</p>
+      </div>
+    </div>
   </div>
 
   <footer>
